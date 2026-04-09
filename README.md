@@ -25,6 +25,7 @@ python 子域名爆破.py
 
 
 结果会保存在 result/result.xlsx  文件中
+<img width="1919" height="767" alt="image-20260409121129132" src="https://github.com/user-attachments/assets/1f1ff370-e5d2-4540-b375-6ea2fa035660" />
 
 
 
