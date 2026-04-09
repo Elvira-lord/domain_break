@@ -16,8 +16,6 @@ python 子域名爆破.py
 
 
 
-
-
 或者直接双击 gui.exe ,快速运行
 
 ![image-20260409120140221](C:\Users\lordinglord\AppData\Roaming\Typora\typora-user-images\image-20260409120140221.png)
