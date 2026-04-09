@@ -11,20 +11,22 @@ dns初步解析是否存在该域名->常见web端口连接->对初步能连接�
 使用方法：直接运行脚本 子域名爆破工具.py
 
 python 子域名爆破.py
+<img width="994" height="387" alt="image" src="https://github.com/user-attachments/assets/10320abf-161b-4a79-b58f-b4c0e3552389" />
 
-![image-20260409120446533](C:\Users\lordinglord\AppData\Roaming\Typora\typora-user-images\image-20260409120446533.png)
+
 
 
 
 或者直接双击 gui.exe ,快速运行
 
-![image-20260409120140221](C:\Users\lordinglord\AppData\Roaming\Typora\typora-user-images\image-20260409120140221.png)
+<img width="995" height="783" alt="image" src="https://github.com/user-attachments/assets/11f5a6a5-0cfa-4958-9b40-5fa27322f31a" />
+
 
 
 
 结果会保存在 result/result.xlsx  文件中
 
-![image-20260409121129132](C:\Users\lordinglord\AppData\Roaming\Typora\typora-user-images\image-20260409121129132.png)
+
 
 
 
